@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-30T15:35:20.651+09:00",
+  "updated_at": "2026-12-01T23:38:56.618+09:00",
   "stats": {
-    "사단법인 오늘은": 5,
-    "청년재단": 4,
+    "사단법인 오늘은": 2,
+    "청년재단": 5,
     "고민정거장": 5,
     "(주)안무서운회사": 5,
     "광명시 청년동": 5,
     "무브유어마인드": 5,
     "서울청년기지개센터": 5
   },
-  "total": 34,
+  "total": 32,
   "items": [
     {
       "title": "[뉴스웍스 정책토론회④] 고립·은둔 청년, 개인 넘어 사회의 과제로…...",
@@ -26,51 +26,37 @@
       "portal": "네이버"
     },
     {
-      "title": "안무서운회사, 민간 기관과 고립·은둔 청년 일경험 프로그램 '청년On U...",
-      "url": "https://www.hankyung.com/article/202611029752O",
-      "date": "Tue, 03 Nov 2026 10:01:00 +0900",
-      "source": "사단법인 오늘은",
-      "portal": "네이버"
-    },
-    {
-      "title": "고립·은둔 청년 24명, 민관 19곳서 3개월 일경험… 나눔·구호·사회적...",
-      "url": "https://www.donga.com/news/Economy/article/all/20261102/134949060/1",
-      "date": "Tue, 03 Nov 2026 10:01:00 +0900",
-      "source": "사단법인 오늘은",
-      "portal": "네이버"
-    },
-    {
-      "title": "안무서운회사, 민간 단체와 고립·은둔 청년 일경험 ‘청년On Up(청년온...",
-      "url": "https://www.khan.co.kr/article/202611030955018",
-      "date": "Tue, 03 Nov 2026 09:55:00 +0900",
-      "source": "사단법인 오늘은",
-      "portal": "네이버"
-    },
-    {
-      "title": "시흥시청소년청년재단 산하 유스센터 3곳, 도 자원봉사대회 등 4관왕 달...",
-      "url": "https://www.kgnews.co.kr/news/article.html?no=921745",
-      "date": "Mon, 30 Nov 2026 14:06:00 +0900",
+      "title": "군포 청년들, 반월호수에 수달 안내판…환경정책 6건 제안",
+      "url": "http://www.newstown.co.kr/news/articleView.html?idxno=724120",
+      "date": "Tue, 01 Dec 2026 23:13:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "성남시청소년청년재단  수정유스센터 5년여 재정비 마치고 새 출발",
-      "url": "https://www.ajunews.com/view/20261130133917888",
-      "date": "Mon, 30 Nov 2026 13:54:00 +0900",
+      "title": "수도권서 부울경 온 청년 2천만원 대출 가능",
+      "url": "http://www.gnmaeil.com/news/articleView.html?idxno=599877",
+      "date": "Tue, 01 Dec 2026 21:42:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "논산시청소년청년재단, 탄소중립 체험 클래스 운영",
-      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196401",
-      "date": "Mon, 30 Nov 2026 13:32:00 +0900",
+      "title": "BNK경남은행, 지역 정착 청년에 최대 2000만원 대출",
+      "url": "https://www.ulsanpress.net/news/articleView.html?idxno=588090",
+      "date": "Tue, 01 Dec 2026 21:42:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "성남시청소년청년재단 수정유스센터, 5년여 재정비 끝에 재개관",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2024965",
-      "date": "Mon, 30 Nov 2026 12:58:00 +0900",
+      "title": "BNK경남은행, 수도권서 이주한 청년에 최대 2000만원 대출",
+      "url": "https://www.kukinews.com/article/view/kuk202612010249",
+      "date": "Tue, 01 Dec 2026 21:00:00 +0900",
+      "source": "청년재단",
+      "portal": "네이버"
+    },
+    {
+      "title": "수도권 청년 지역안착 돕는다… BNK경남銀, 신용대출 출시",
+      "url": "http://www.ujeil.com/news/articleView.html?idxno=396214",
+      "date": "Tue, 01 Dec 2026 20:30:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
@@ -215,6 +201,13 @@
       "portal": "네이버"
     },
     {
+      "title": "서울청년기지개센터, 공모전 358점 접수…수상작 9점 선정",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767672",
+      "date": "Mon, 30 Nov 2026 16:38:00 +0900",
+      "source": "서울청년기지개센터",
+      "portal": "네이버"
+    },
+    {
       "title": "[뉴스웍스 정책토론회④] 고립·은둔 청년, 개인 넘어 사회의 과제로…...",
       "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904544",
       "date": "Thu, 26 Nov 2026 16:16:00 +0900",
@@ -239,13 +232,6 @@
       "title": "[알립니다] '2026 고립·은둔청년 국회 토론회 및 정책대상' 오는 26일 개...",
       "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=903901",
       "date": "Mon, 23 Nov 2026 08:00:00 +0900",
-      "source": "서울청년기지개센터",
-      "portal": "네이버"
-    },
-    {
-      "title": "한국티소믈리에연구원, 서울 청년 대상 ‘차와 수면명상’ 온라인 프로...",
-      "url": "https://www.thepowernews.co.kr/view.php?ud=2026111716494424729aeda69934_7",
-      "date": "Wed, 18 Nov 2026 08:40:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     }
