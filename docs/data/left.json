@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T08:59:54.606+09:00",
+  "updated_at": "2026-12-04T22:24:33.538+09:00",
   "stats": {
-    "사단법인 오늘은": 2,
+    "사단법인 오늘은": 1,
     "청년재단": 5,
     "고민정거장": 5,
     "(주)안무서운회사": 5,
@@ -9,19 +9,12 @@
     "무브유어마인드": 5,
     "서울청년기지개센터": 5
   },
-  "total": 32,
+  "total": 31,
   "items": [
     {
-      "title": "[뉴스웍스 정책토론회④] 고립·은둔 청년, 개인 넘어 사회의 과제로…...",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904544",
-      "date": "Thu, 26 Nov 2026 16:16:00 +0900",
-      "source": "사단법인 오늘은",
-      "portal": "네이버"
-    },
-    {
-      "title": "[뉴스웍스 정책토론회①] 고립·은둔 청년 회복 이끈 주역들…국회 정책...",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904548",
-      "date": "Thu, 26 Nov 2026 16:00:00 +0900",
+      "title": "어제는 정년연장 오늘은 청년고용 대책..與, 일자리 세대 충돌 해소할까",
+      "url": "https://www.fnnews.com/news/202612041447031962",
+      "date": "Fri, 04 Dec 2026 16:19:00 +0900",
       "source": "사단법인 오늘은",
       "portal": "네이버"
     },
@@ -47,16 +40,16 @@
       "portal": "네이버"
     },
     {
-      "title": "BNK경남은행, ‘지역안착 청년 신용대출’ 출시",
-      "url": "https://biz.heraldcorp.com/article/10957151?ref=naver",
-      "date": "Wed, 02 Dec 2026 17:28:00 +0900",
+      "title": "청년재단, ‘2026 청년센터 지원사업 성과공유회’ 진행",
+      "url": "https://www.joongang.co.kr/article/25483999",
+      "date": "Wed, 02 Dec 2026 17:05:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "청년재단, ‘2026 청년센터 지원사업 성과공유회’ 진행",
-      "url": "https://www.joongang.co.kr/article/25483999",
-      "date": "Wed, 02 Dec 2026 17:05:00 +0900",
+      "title": "BNK경남은행, ‘지역안착 청년 신용대출’ 출시",
+      "url": "https://www.segye.com/newsView/20261202515413?OutUrl=naver",
+      "date": "Wed, 02 Dec 2026 16:13:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
