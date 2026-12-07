@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:07:08.125+09:00",
+  "updated_at": "2026-12-07T15:35:59.619+09:00",
   "stats": {
     "사단법인 오늘은": 4,
     "청년재단": 5,
@@ -40,9 +40,30 @@
       "portal": "네이버"
     },
     {
-      "title": "'친명' 청년재단 이사장  통일부·성평등부 개칭하고 새벽배송 규제 말...",
-      "url": "https://www.hankyung.com/article/202612037657i",
-      "date": "Thu, 03 Dec 2026 15:29:00 +0900",
+      "title": "성남시청소년청년재단  청소년 150명 대상 AI 교육 모두 마쳐",
+      "url": "https://www.ajunews.com/view/20261207140532629",
+      "date": "Mon, 07 Dec 2026 14:16:00 +0900",
+      "source": "청년재단",
+      "portal": "네이버"
+    },
+    {
+      "title": "'전북형 청년정책 종합상담 매뉴얼' 개발…청년허브센터",
+      "url": "https://www.newsis.com/view/NISX20261207_0003898692",
+      "date": "Mon, 07 Dec 2026 14:09:00 +0900",
+      "source": "청년재단",
+      "portal": "네이버"
+    },
+    {
+      "title": "전북청년허브센터, '전북형 청년정책 종합상담 운영 매뉴얼' 개발…기초...",
+      "url": "https://www.etnews.com/20261207000263",
+      "date": "Mon, 07 Dec 2026 13:33:00 +0900",
+      "source": "청년재단",
+      "portal": "네이버"
+    },
+    {
+      "title": "성남시청소년청년재단, 취약계층 청소년 150명에 AI 교육",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3774306",
+      "date": "Mon, 07 Dec 2026 11:40:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
@@ -50,27 +71,6 @@
       "title": "청년재단, ‘2026 청년센터 지원사업 성과공유회’ 개최",
       "url": "https://www.kmib.co.kr/article/20261202502092",
       "date": "Wed, 02 Dec 2026 18:23:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "청년재단, ‘2026 청년센터 지원사업 성과공유회’ 진행",
-      "url": "https://www.joongang.co.kr/article/25483999",
-      "date": "Wed, 02 Dec 2026 17:05:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "BNK경남은행, ‘지역안착 청년 신용대출’ 출시",
-      "url": "https://www.segye.com/newsView/20261202515413?OutUrl=naver",
-      "date": "Wed, 02 Dec 2026 16:13:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "매치그룹 라스코프 CEO, 국회 ‘미혼 청년 관계 형성’ 정책 토론회 참...",
-      "url": "https://www.donga.com/news/Economy/article/all/20261202/135130892/1",
-      "date": "Wed, 02 Dec 2026 16:02:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
@@ -138,8 +138,8 @@
       "portal": "네이버"
     },
     {
-      "title": "안무서운회사, 민간 기관과 고립·은둔 청년 일경험 프로그램 '청년On U...",
-      "url": "https://www.hankyung.com/article/202611029752O",
+      "title": "안무서운회사·청년재단, 19개 기관과 맞손… 고립·은둔 청년 24명 일경...",
+      "url": "https://www.fnnews.com/news/202611021017132902",
       "date": "Tue, 03 Nov 2026 10:01:00 +0900",
       "source": "(주)안무서운회사",
       "portal": "네이버"
@@ -215,6 +215,27 @@
       "portal": "네이버"
     },
     {
+      "title": "[12월 7일(월) 오늘, 서울시] 비상벨 소리 놓치지 않은 소방관 2명…차량...",
+      "url": "https://www.dailian.co.kr/news/view/1723804/?sc=Naver",
+      "date": "Mon, 07 Dec 2026 08:56:00 +0900",
+      "source": "서울청년기지개센터",
+      "portal": "네이버"
+    },
+    {
+      "title": "서울시, 고립·은둔 청년 200명에게 '안부살핌소포'…상담 연결 지원",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=850444",
+      "date": "Sun, 06 Dec 2026 20:26:00 +0900",
+      "source": "서울청년기지개센터",
+      "portal": "네이버"
+    },
+    {
+      "title": "고립·은둔 청년 찾아가는 지자체…서울시 '안부살핌소포' 발송",
+      "url": "http://www.4th.kr/news/articleView.html?idxno=2123543",
+      "date": "Sun, 06 Dec 2026 17:18:00 +0900",
+      "source": "서울청년기지개센터",
+      "portal": "네이버"
+    },
+    {
       "title": "서울시, 고립·은둔청년 200명에 '안부소포' 보낸다",
       "url": "https://www.insight.co.kr/news/585002",
       "date": "Sun, 06 Dec 2026 13:42:00 +0900",
@@ -225,27 +246,6 @@
       "title": "세상 밖 나오기 어려운 청년들…서울시, '안부살핌소포' 200명에게 보낸...",
       "url": "https://www.edaily.co.kr/News/Read?newsId=01394006645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
       "date": "Sun, 06 Dec 2026 11:17:00 +0900",
-      "source": "서울청년기지개센터",
-      "portal": "네이버"
-    },
-    {
-      "title": "서울시, 고립·은둔청년 200명에게 '안부살핌소포' 발송",
-      "url": "https://www.newsis.com/view/NISX20261204_0003896657",
-      "date": "Sun, 06 Dec 2026 11:15:00 +0900",
-      "source": "서울청년기지개센터",
-      "portal": "네이버"
-    },
-    {
-      "title": "서울시, 고립·은둔 청년 200명에 '안부살핌소포' 발송",
-      "url": "https://www.news1.kr/local/moi/6376853",
-      "date": "Sun, 06 Dec 2026 11:15:00 +0900",
-      "source": "서울청년기지개센터",
-      "portal": "네이버"
-    },
-    {
-      "title": "서울청년기지개센터, 공모전 358점 접수…수상작 9점 선정",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767672",
-      "date": "Mon, 30 Nov 2026 16:38:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     }
