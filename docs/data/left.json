@@ -1,56 +1,28 @@
 {
-  "updated_at": "2026-12-08T19:01:21.044+09:00",
+  "updated_at": "2026-12-09T18:59:31.737+09:00",
   "stats": {
-    "사단법인 오늘은": 1,
-    "청년재단": 5,
+    "사단법인 오늘은": 2,
+    "청년재단": 0,
     "고민정거장": 5,
     "(주)안무서운회사": 5,
     "광명시 청년동": 5,
     "무브유어마인드": 5,
     "서울청년기지개센터": 5
   },
-  "total": 31,
+  "total": 27,
   "items": [
     {
-      "title": "오늘도 허탕이네  돌아선 청년들…50대 경력직 벽은 높았다",
-      "url": "https://www.hankyung.com/article/2026120874461",
-      "date": "Tue, 08 Dec 2026 18:07:00 +0900",
+      "title": "[뉴스웍스 정책토론회④] 고립·은둔 청년, 개인 넘어 사회의 과제로…...",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904544",
+      "date": "Thu, 26 Nov 2026 16:16:00 +0900",
       "source": "사단법인 오늘은",
       "portal": "네이버"
     },
     {
-      "title": "전북 청년의 별들이 한자리에…'2026 전북 별담 청년제' 성황리 개최",
-      "url": "https://www.etnews.com/20261208000352",
-      "date": "Tue, 08 Dec 2026 15:00:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "전북창조경제혁신센터 전북형 청년정책 종합상담 운영 매뉴얼 개발",
-      "url": "http://www.jjn.co.kr/news/articleView.html?idxno=1059433",
-      "date": "Tue, 08 Dec 2026 14:14:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "청년 1000명 의견 반영…전북청년허브센터, 맞춤형 종합상담체계 구축",
-      "url": "https://www.etoday.co.kr/news/view/2658211",
-      "date": "Tue, 08 Dec 2026 12:14:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "시흥시의회 “시청소년청년재단, 장애인 의무고용 비율 미충족…고용부...",
-      "url": "https://www.kukinews.com/article/view/kuk202612080006",
-      "date": "Tue, 08 Dec 2026 10:34:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "성남시청소년청년재단  청소년 150명 대상 AI 교육 모두 마쳐",
-      "url": "https://www.ajunews.com/view/20261207140532629",
-      "date": "Mon, 07 Dec 2026 14:16:00 +0900",
-      "source": "청년재단",
+      "title": "[뉴스웍스 정책토론회①] 고립·은둔 청년 회복 이끈 주역들…국회 정책...",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904548",
+      "date": "Thu, 26 Nov 2026 16:00:00 +0900",
+      "source": "사단법인 오늘은",
       "portal": "네이버"
     },
     {
@@ -110,15 +82,15 @@
       "portal": "네이버"
     },
     {
-      "title": "안무서운회사, 민간 기관과 고립·은둔 청년 일경험 프로그램 '청년On U...",
-      "url": "https://www.hankyung.com/article/202611029752O",
+      "title": "안무서운회사·청년재단, 19개 기관과 맞손… 고립·은둔 청년 24명 일경...",
+      "url": "https://www.fnnews.com/news/202611021017132902",
       "date": "Tue, 03 Nov 2026 10:01:00 +0900",
       "source": "(주)안무서운회사",
       "portal": "네이버"
     },
     {
-      "title": "안무서운회사·청년재단, 19개 기관과 맞손… 고립·은둔 청년 24명 일경...",
-      "url": "https://www.fnnews.com/news/202611021017132902",
+      "title": "안무서운회사, 민간 기관과 고립·은둔 청년 일경험 프로그램 '청년On U...",
+      "url": "https://www.hankyung.com/article/202611029752O",
       "date": "Tue, 03 Nov 2026 10:01:00 +0900",
       "source": "(주)안무서운회사",
       "portal": "네이버"
@@ -194,37 +166,37 @@
       "portal": "네이버"
     },
     {
-      "title": "고립·은둔청년 200명에 '안부소포'…집배원이 위기징후 살핀다",
-      "url": "http://www.dailypop.kr/news/articleView.html?idxno=105447",
-      "date": "Tue, 08 Dec 2026 10:26:00 +0900",
+      "title": "서울시, 고립·은둔청년 토크콘서트 개최…오은영 박사도 힘 보태",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02840486645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "date": "Wed, 09 Dec 2026 11:27:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     },
     {
-      "title": "고립·은둔 청년 10명, AI로 웹게임 제작…쇼케이스서 공개",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3775182",
-      "date": "Tue, 08 Dec 2026 08:38:00 +0900",
+      "title": "서울시, 고립·은둔 청년과 가족 위한 특강 및 토크콘서트 개최",
+      "url": "https://www.ajunews.com/view/20261209101718057",
+      "date": "Wed, 09 Dec 2026 11:20:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     },
     {
-      "title": "[12월 7일(월) 오늘, 서울시] 비상벨 소리 놓치지 않은 소방관 2명…차량...",
-      "url": "https://www.dailian.co.kr/news/view/1723804/?sc=Naver",
-      "date": "Mon, 07 Dec 2026 08:56:00 +0900",
+      "title": "고립·은둔 청년과 가족의 일상 회복 지원...오세훈 시장⸱오은영 박사...",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123621",
+      "date": "Wed, 09 Dec 2026 11:16:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     },
     {
-      "title": "서울시, 고립·은둔 청년 200명에게 '안부살핌소포'…상담 연결 지원",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=850444",
-      "date": "Sun, 06 Dec 2026 20:26:00 +0900",
+      "title": "오세훈·오은영, 고립·은둔청년과 가족 만난다…회복 해법 모색",
+      "url": "https://www.news1.kr/local/moi/6380501",
+      "date": "Wed, 09 Dec 2026 11:15:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     },
     {
-      "title": "고립·은둔 청년 찾아가는 지자체…서울시 '안부살핌소포' 발송",
-      "url": "http://www.4th.kr/news/articleView.html?idxno=2123543",
-      "date": "Sun, 06 Dec 2026 17:18:00 +0900",
+      "title": "오세훈 시장·오은영 박사, 고립·은둔청년 가족 위한 토크콘서트",
+      "url": "https://www.mt.co.kr/policy/2026/12/09/2026120909443439891",
+      "date": "Wed, 09 Dec 2026 11:15:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     }
