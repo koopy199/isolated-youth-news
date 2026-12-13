@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T22:53:20.922+09:00",
+  "updated_at": "2026-12-13T20:57:36.744+09:00",
   "stats": {
-    "사단법인 오늘은": 3,
+    "사단법인 오늘은": 4,
     "청년재단": 5,
     "고민정거장": 5,
     "(주)안무서운회사": 5,
@@ -9,7 +9,7 @@
     "무브유어마인드": 5,
     "서울청년기지개센터": 5
   },
-  "total": 33,
+  "total": 34,
   "items": [
     {
       "title": "[뉴스웍스 정책토론회④] 고립·은둔 청년, 개인 넘어 사회의 과제로…...",
@@ -33,6 +33,34 @@
       "portal": "네이버"
     },
     {
+      "title": "사단법인 오늘은, 청년 마음 챙김 위한 문화예술 참여 프로그램 '아트퍼...",
+      "url": "https://www.lifein.news/news/articleView.html?idxno=17618",
+      "date": "Wed, 31 Jul 2024 11:02:00 +0900",
+      "source": "사단법인 오늘은",
+      "portal": "네이버"
+    },
+    {
+      "title": "전역 후 체계적 진로 설계…모르고 지나친 청년정책 알렸다",
+      "url": "https://kookbang.dema.mil.kr/newsWeb/20261214/9/ATCE_CTGR_0010010000/view.do",
+      "date": "Sun, 13 Dec 2026 15:32:00 +0900",
+      "source": "청년재단",
+      "portal": "네이버"
+    },
+    {
+      "title": "성남시청소년청년재단, 가족친화인증 5회 연속 획득",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094417",
+      "date": "Sun, 13 Dec 2026 12:18:00 +0900",
+      "source": "청년재단",
+      "portal": "네이버"
+    },
+    {
+      "title": "박노진 논산시의원  청소년·청년 기능 분리하고 청년센터 독립해야",
+      "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926430",
+      "date": "Sun, 13 Dec 2026 09:46:00 +0900",
+      "source": "청년재단",
+      "portal": "네이버"
+    },
+    {
       "title": "박노진 논산시의원  청년이 남을 지역 환경 조성은 시 책임",
       "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=457615",
       "date": "Sat, 12 Dec 2026 11:40:00 +0900",
@@ -43,27 +71,6 @@
       "title": "청년재단, 제주서 지역성장 정책 워크숍 '토크케이션 제주' 개최",
       "url": "http://www.finomy.com/news/articleView.html?idxno=269717",
       "date": "Fri, 11 Dec 2026 16:24:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "박노진 의원,  논산시 청소년청년재단 기능 분리해야",
-      "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419334",
-      "date": "Fri, 11 Dec 2026 16:14:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "청년재단, ‘토크케이션 제주’ 개최… 지역 청년의 지속가능한 성장 지...",
-      "url": "https://www.seoul.co.kr/news/economy/2026/12/11/20261211500198?wlog_tag3=naver",
-      "date": "Fri, 11 Dec 2026 15:57:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "청년재단, ‘토크케이션 제주’ 정책 간담회 개최...지역 청년 성장 지...",
-      "url": "https://www.lawissue.co.kr/view.php?ud=2026121115143165719aeda69934_12",
-      "date": "Fri, 11 Dec 2026 15:32:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
@@ -124,15 +131,15 @@
       "portal": "네이버"
     },
     {
-      "title": "안무서운회사·청년재단, 19개 기관과 맞손… 고립·은둔 청년 24명 일경...",
-      "url": "https://www.fnnews.com/news/202611021017132902",
+      "title": "안무서운회사, 민간 기관과 고립·은둔 청년 일경험 프로그램 '청년On U...",
+      "url": "https://www.hankyung.com/article/202611029752O",
       "date": "Tue, 03 Nov 2026 10:01:00 +0900",
       "source": "(주)안무서운회사",
       "portal": "네이버"
     },
     {
-      "title": "안무서운회사, 민간 기관과 고립·은둔 청년 일경험 프로그램 '청년On U...",
-      "url": "https://www.hankyung.com/article/202611029752O",
+      "title": "안무서운회사·청년재단, 19개 기관과 맞손… 고립·은둔 청년 24명 일경...",
+      "url": "https://www.fnnews.com/news/202611021017132902",
       "date": "Tue, 03 Nov 2026 10:01:00 +0900",
       "source": "(주)안무서운회사",
       "portal": "네이버"
