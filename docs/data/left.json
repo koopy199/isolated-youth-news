@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-13T20:57:36.744+09:00",
+  "updated_at": "2026-12-14T21:46:01.046+09:00",
   "stats": {
-    "사단법인 오늘은": 4,
-    "청년재단": 5,
+    "사단법인 오늘은": 2,
+    "청년재단": 3,
     "고민정거장": 5,
     "(주)안무서운회사": 5,
     "광명시 청년동": 5,
     "무브유어마인드": 5,
     "서울청년기지개센터": 5
   },
-  "total": 34,
+  "total": 30,
   "items": [
     {
       "title": "[뉴스웍스 정책토론회④] 고립·은둔 청년, 개인 넘어 사회의 과제로…...",
@@ -26,51 +26,23 @@
       "portal": "네이버"
     },
     {
-      "title": "사단법인 오늘은, 고립청년 연결을 지원하는 '선라이즈캠프' 참가자 모...",
-      "url": "https://www.lifein.news/news/articleView.html?idxno=17624",
-      "date": "Thu, 01 Aug 2024 10:38:00 +0900",
-      "source": "사단법인 오늘은",
-      "portal": "네이버"
-    },
-    {
-      "title": "사단법인 오늘은, 청년 마음 챙김 위한 문화예술 참여 프로그램 '아트퍼...",
-      "url": "https://www.lifein.news/news/articleView.html?idxno=17618",
-      "date": "Wed, 31 Jul 2024 11:02:00 +0900",
-      "source": "사단법인 오늘은",
-      "portal": "네이버"
-    },
-    {
-      "title": "전역 후 체계적 진로 설계…모르고 지나친 청년정책 알렸다",
-      "url": "https://kookbang.dema.mil.kr/newsWeb/20261214/9/ATCE_CTGR_0010010000/view.do",
-      "date": "Sun, 13 Dec 2026 15:32:00 +0900",
+      "title": "[패트롤] 수원시청소년청년재단-수원시-수원도시공사",
+      "url": "https://www.ekn.kr/web/view.php?key=20261214020473043",
+      "date": "Mon, 14 Dec 2026 16:22:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "성남시청소년청년재단, 가족친화인증 5회 연속 획득",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094417",
-      "date": "Sun, 13 Dec 2026 12:18:00 +0900",
+      "title": "논산시의회, 청년정책 독립성 강화·지역공동체 활성화 주문",
+      "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333713",
+      "date": "Mon, 14 Dec 2026 14:54:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "박노진 논산시의원  청소년·청년 기능 분리하고 청년센터 독립해야",
-      "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926430",
-      "date": "Sun, 13 Dec 2026 09:46:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "박노진 논산시의원  청년이 남을 지역 환경 조성은 시 책임",
-      "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=457615",
-      "date": "Sat, 12 Dec 2026 11:40:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "청년재단, 제주서 지역성장 정책 워크숍 '토크케이션 제주' 개최",
-      "url": "http://www.finomy.com/news/articleView.html?idxno=269717",
-      "date": "Fri, 11 Dec 2026 16:24:00 +0900",
+      "title": "성남시청소년청년재단, '꿈드림 유니버스'서 학교 밖 청소년 성장 공유",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030518",
+      "date": "Mon, 14 Dec 2026 10:06:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
