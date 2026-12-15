@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T21:46:01.046+09:00",
+  "updated_at": "2026-12-16T03:37:11.419+09:00",
   "stats": {
-    "사단법인 오늘은": 2,
-    "청년재단": 3,
+    "사단법인 오늘은": 0,
+    "청년재단": 5,
     "고민정거장": 5,
     "(주)안무서운회사": 5,
     "광명시 청년동": 5,
@@ -12,37 +12,37 @@
   "total": 30,
   "items": [
     {
-      "title": "[뉴스웍스 정책토론회④] 고립·은둔 청년, 개인 넘어 사회의 과제로…...",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904544",
-      "date": "Thu, 26 Nov 2026 16:16:00 +0900",
-      "source": "사단법인 오늘은",
-      "portal": "네이버"
-    },
-    {
-      "title": "[뉴스웍스 정책토론회①] 고립·은둔 청년 회복 이끈 주역들…국회 정책...",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904548",
-      "date": "Thu, 26 Nov 2026 16:00:00 +0900",
-      "source": "사단법인 오늘은",
-      "portal": "네이버"
-    },
-    {
-      "title": "[패트롤] 수원시청소년청년재단-수원시-수원도시공사",
-      "url": "https://www.ekn.kr/web/view.php?key=20261214020473043",
-      "date": "Mon, 14 Dec 2026 16:22:00 +0900",
+      "title": "‘청소년의 내일을 키우는 꿈’…성남시청소년청년재단 양경석 대표이...",
+      "url": "https://www.kyeonggi.com/article/20261215580047",
+      "date": "Tue, 15 Dec 2026 15:50:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "논산시의회, 청년정책 독립성 강화·지역공동체 활성화 주문",
-      "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333713",
-      "date": "Mon, 14 Dec 2026 14:54:00 +0900",
+      "title": "부산 강서구·산단공 부산본부, 명지·녹산산단 '청년 정착' 방안 논의",
+      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028352",
+      "date": "Tue, 15 Dec 2026 15:28:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "성남시청소년청년재단, '꿈드림 유니버스'서 학교 밖 청소년 성장 공유",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030518",
-      "date": "Mon, 14 Dec 2026 10:06:00 +0900",
+      "title": "성남시청소년청년재단·굿네이버스, 위기청소년에 3억4천만원 상당 물품...",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005824",
+      "date": "Tue, 15 Dec 2026 14:34:00 +0900",
+      "source": "청년재단",
+      "portal": "네이버"
+    },
+    {
+      "title": "웍스피어, 경계선지능 청년 취업 지원으로 고용노동부 장관상",
+      "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108837",
+      "date": "Tue, 15 Dec 2026 14:16:00 +0900",
+      "source": "청년재단",
+      "portal": "네이버"
+    },
+    {
+      "title": "청년재단, 청년다다름사업 성과 보고서 발간...참여자 77%  복합 어려움...",
+      "url": "https://www.dailian.co.kr/news/view/1727402/?sc=Naver",
+      "date": "Tue, 15 Dec 2026 13:33:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
@@ -82,13 +82,6 @@
       "portal": "네이버"
     },
     {
-      "title": "[뉴스웍스 정책토론회④] 고립·은둔 청년, 개인 넘어 사회의 과제로…...",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904544",
-      "date": "Thu, 26 Nov 2026 16:16:00 +0900",
-      "source": "(주)안무서운회사",
-      "portal": "네이버"
-    },
-    {
       "title": "[뉴스웍스 정책토론회③] 취업이 회복의 전부 아냐…고립·은둔 청년 성...",
       "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904551",
       "date": "Thu, 26 Nov 2026 16:10:00 +0900",
@@ -113,6 +106,13 @@
       "title": "안무서운회사·청년재단, 19개 기관과 맞손… 고립·은둔 청년 24명 일경...",
       "url": "https://www.fnnews.com/news/202611021017132902",
       "date": "Tue, 03 Nov 2026 10:01:00 +0900",
+      "source": "(주)안무서운회사",
+      "portal": "네이버"
+    },
+    {
+      "title": "안무서운회사, 민간 단체와 고립·은둔 청년 일경험 ‘청년On Up(청년온...",
+      "url": "https://www.khan.co.kr/article/202611030955018",
+      "date": "Tue, 03 Nov 2026 09:55:00 +0900",
       "source": "(주)안무서운회사",
       "portal": "네이버"
     },
