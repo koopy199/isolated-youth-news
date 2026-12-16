@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T03:37:11.419+09:00",
+  "updated_at": "2026-12-16T20:11:19.435+09:00",
   "stats": {
-    "사단법인 오늘은": 0,
+    "사단법인 오늘은": 1,
     "청년재단": 5,
     "고민정거장": 5,
     "(주)안무서운회사": 5,
@@ -9,40 +9,47 @@
     "무브유어마인드": 5,
     "서울청년기지개센터": 5
   },
-  "total": 30,
+  "total": 31,
   "items": [
     {
-      "title": "‘청소년의 내일을 키우는 꿈’…성남시청소년청년재단 양경석 대표이...",
-      "url": "https://www.kyeonggi.com/article/20261215580047",
-      "date": "Tue, 15 Dec 2026 15:50:00 +0900",
+      "title": "어제는 '복붙' 오늘은 '존중'…청년 눈치 보는 민주당",
+      "url": "https://www.hankyung.com/article/202612163745H",
+      "date": "Wed, 16 Dec 2026 15:48:00 +0900",
+      "source": "사단법인 오늘은",
+      "portal": "네이버"
+    },
+    {
+      "title": "“취업만 도와선 부족”…청년다다름 참여자 77% 복합 어려움",
+      "url": "https://futurechosun.com/?p=169703",
+      "date": "Wed, 16 Dec 2026 17:48:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "부산 강서구·산단공 부산본부, 명지·녹산산단 '청년 정착' 방안 논의",
-      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028352",
-      "date": "Tue, 15 Dec 2026 15:28:00 +0900",
+      "title": "청년재단, '청년다다름사업 임팩트 리포트 2026' 발간",
+      "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075382",
+      "date": "Wed, 16 Dec 2026 16:24:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "성남시청소년청년재단·굿네이버스, 위기청소년에 3억4천만원 상당 물품...",
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005824",
-      "date": "Tue, 15 Dec 2026 14:34:00 +0900",
+      "title": "청년재단, ‘청년다다름사업 임팩트 리포트 2026’ 발간...분절된 지원체...",
+      "url": "https://www.globalepic.co.kr/view.php?ud=2026121615321239769aeda69934_29",
+      "date": "Wed, 16 Dec 2026 15:40:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "웍스피어, 경계선지능 청년 취업 지원으로 고용노동부 장관상",
-      "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108837",
-      "date": "Tue, 15 Dec 2026 14:16:00 +0900",
+      "title": "청년재단, '청년다다름사업 임팩트 리포트 2026' 발간…청년 1인당 평균...",
+      "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160289385673258",
+      "date": "Wed, 16 Dec 2026 15:38:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "청년재단, 청년다다름사업 성과 보고서 발간...참여자 77%  복합 어려움...",
-      "url": "https://www.dailian.co.kr/news/view/1727402/?sc=Naver",
-      "date": "Tue, 15 Dec 2026 13:33:00 +0900",
+      "title": "청년재단, '청년다다름사업 임팩트 리포트 2026' 발간… 8년간 1,785명 맞...",
+      "url": "https://www.apnews.kr/news/articleView.html?idxno=3054227",
+      "date": "Wed, 16 Dec 2026 15:38:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
@@ -187,6 +194,13 @@
       "portal": "네이버"
     },
     {
+      "title": "서울청년기지개센터, 창작활동으로 고립·은둔청년 사회진입 지원",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3783414",
+      "date": "Wed, 16 Dec 2026 09:22:00 +0900",
+      "source": "서울청년기지개센터",
+      "portal": "네이버"
+    },
+    {
       "title": "오은영 박사, 고립·은둔청년 가족 회복 위한 부모교육 특강…이해와 소...",
       "url": "https://www.lecturernews.com/news/articleView.html?idxno=215244",
       "date": "Sat, 12 Dec 2026 15:06:00 +0900",
@@ -211,13 +225,6 @@
       "title": "구로구의회 '쉬었음 청년 지원정책 연구회',청년기지개센터 현장 의견 ...",
       "url": "https://www.m-i.kr/news/articleView.html?idxno=2029900",
       "date": "Fri, 11 Dec 2026 10:14:00 +0900",
-      "source": "서울청년기지개센터",
-      "portal": "네이버"
-    },
-    {
-      "title": "서울시, 고립·은둔청년 토크콘서트 개최…오은영 박사도 힘 보태",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02840486645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "date": "Wed, 09 Dec 2026 11:27:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     }
