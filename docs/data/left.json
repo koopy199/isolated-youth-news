@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T13:52:24.585+09:00",
+  "updated_at": "2026-12-18T13:12:16.927+09:00",
   "stats": {
-    "사단법인 오늘은": 1,
+    "사단법인 오늘은": 0,
     "청년재단": 5,
     "고민정거장": 5,
     "(주)안무서운회사": 5,
@@ -9,47 +9,40 @@
     "무브유어마인드": 5,
     "서울청년기지개센터": 5
   },
-  "total": 31,
+  "total": 30,
   "items": [
     {
-      "title": "어제는 '복붙' 오늘은 '존중'…청년 눈치 보는 민주당",
-      "url": "https://www.hankyung.com/article/202612163745H",
-      "date": "Wed, 16 Dec 2026 15:48:00 +0900",
-      "source": "사단법인 오늘은",
-      "portal": "네이버"
-    },
-    {
-      "title": "성남시청소년청년재단, '쉬운 우리말 쓰기'로 공공언어 문턱 낮춰",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2032171",
-      "date": "Thu, 17 Dec 2026 10:28:00 +0900",
+      "title": "시흥시, 청소년·청년동아리 643개 지원…역대 최대 규모",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096687",
+      "date": "Fri, 18 Dec 2026 11:32:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "“취업만 도와선 부족”…청년다다름 참여자 77% 복합 어려움",
-      "url": "https://futurechosun.com/?p=169703",
-      "date": "Wed, 16 Dec 2026 17:48:00 +0900",
+      "title": "대기업 다녀도 떠나는 울산, 월급 포기하고 가는 제주…청년 정주의 조...",
+      "url": "https://futurechosun.com/?p=169585",
+      "date": "Fri, 18 Dec 2026 09:42:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "청년재단, '청년다다름사업 임팩트 리포트 2026' 발간",
-      "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075382",
-      "date": "Wed, 16 Dec 2026 16:24:00 +0900",
+      "title": "청년이 지역을 면접하다",
+      "url": "https://futurechosun.com/?p=168568",
+      "date": "Fri, 18 Dec 2026 09:16:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "청년재단, '청년다다름사업 임팩트 리포트 2026' 발간…청년 1인당 평균...",
-      "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160289385673258",
-      "date": "Wed, 16 Dec 2026 15:38:00 +0900",
+      "title": "시흥시 643개 청소년·청년동아리에 6억 3천여만 원 지원",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505892",
+      "date": "Fri, 18 Dec 2026 09:10:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "청년재단, '청년다다름사업 임팩트 리포트 2026' 발간… 8년간 1,785명 맞...",
-      "url": "https://www.apnews.kr/news/articleView.html?idxno=3054227",
-      "date": "Wed, 16 Dec 2026 15:38:00 +0900",
+      "title": "시흥시청소년청년재단, '시흥시 청소년청년동아리지원사업' 643개 동아리...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2032655",
+      "date": "Fri, 18 Dec 2026 09:02:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
@@ -124,6 +117,13 @@
       "portal": "네이버"
     },
     {
+      "title": "청년들 이어주는 플랫폼 '라임'…참가자 2천 명 돌파",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899422&plink=ORI&cooper=NAVER",
+      "date": "Fri, 18 Dec 2026 12:29:00 +0900",
+      "source": "광명시 청년동",
+      "portal": "네이버"
+    },
+    {
       "title": "[패트롤] 광명시-부천시-시흥시-안산시-안양시",
       "url": "https://www.ekn.kr/web/view.php?key=20260723029465298",
       "date": "Thu, 23 Jul 2026 12:22:00 +0900",
@@ -148,13 +148,6 @@
       "title": "우연한 만남이 모임으로…광명시, 청년 플랫폼 '라임' 출발",
       "url": "https://www.etnews.com/20260621000091",
       "date": "Sun, 21 Jun 2026 15:23:00 +0900",
-      "source": "광명시 청년동",
-      "portal": "네이버"
-    },
-    {
-      "title": "광명시, 청년 공공 관계 플랫폼 '라임' 공식 출범",
-      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1267029",
-      "date": "Sun, 21 Jun 2026 14:36:00 +0900",
       "source": "광명시 청년동",
       "portal": "네이버"
     },
@@ -194,37 +187,37 @@
       "portal": "네이버"
     },
     {
-      "title": "고립·은둔청년 8명, 전자책 작가로 첫 무대…북콘서트 개최",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784620",
-      "date": "Thu, 17 Dec 2026 09:06:00 +0900",
+      "title": "오세훈 “고립·은둔 청년 회복에 부모 가교 역할이 가장 중요”",
+      "url": "https://www.dt.co.kr/article/12101290?ref=naver",
+      "date": "Fri, 18 Dec 2026 06:00:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     },
     {
-      "title": "서울청년기지개센터, 창작활동으로 고립·은둔청년 사회진입 지원",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3783414",
-      "date": "Wed, 16 Dec 2026 09:22:00 +0900",
+      "title": "“내 아이가 세상과 단절된 삶을 산다면···부모인 나는 어떻게 해야...",
+      "url": "https://www.khan.co.kr/article/202612172033001",
+      "date": "Thu, 17 Dec 2026 20:33:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     },
     {
-      "title": "오은영 박사, 고립·은둔청년 가족 회복 위한 부모교육 특강…이해와 소...",
-      "url": "https://www.lecturernews.com/news/articleView.html?idxno=215244",
-      "date": "Sat, 12 Dec 2026 15:06:00 +0900",
+      "title": "방 안의 청년, 곁에서 버틴 부모…서울시가 함께 회복 돕는다",
+      "url": "https://www.kukinews.com/article/view/kuk202612170228?mtm_campaign=naver",
+      "date": "Thu, 17 Dec 2026 19:16:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     },
     {
-      "title": "[금주의 제물포구] 책 3천700권 품은 신흥동 작은도서관…마을 사랑방으...",
-      "url": "https://www.joongboo.com/news/articleView.html?idxno=363745118",
-      "date": "Sat, 12 Dec 2026 08:30:00 +0900",
+      "title": "고립·은둔 청년 회복에 부모 역할 중요…가족 지원 확대",
+      "url": "https://www.newsis.com/view/NISX20261217_0003913961",
+      "date": "Thu, 17 Dec 2026 18:14:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     },
     {
-      "title": "취업난에 주거·생계 불안까지…서울청년센터, 청년 복합위기 맞춤형 지...",
-      "url": "https://www.gosiweek.com/article/1065579040315069",
-      "date": "Fri, 11 Dec 2026 11:14:00 +0900",
+      "title": "불안 외면하면 고립 깊어져 …오은영·오세훈, 고립·은둔 청년 회복 해...",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907198",
+      "date": "Thu, 17 Dec 2026 18:14:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     }
