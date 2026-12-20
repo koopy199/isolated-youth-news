@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T13:06:50.252+09:00",
+  "updated_at": "2026-12-20T12:53:05.401+09:00",
   "stats": {
-    "사단법인 오늘은": 0,
+    "사단법인 오늘은": 2,
     "청년재단": 5,
     "고민정거장": 5,
     "(주)안무서운회사": 5,
@@ -9,8 +9,36 @@
     "무브유어마인드": 5,
     "서울청년기지개센터": 5
   },
-  "total": 30,
+  "total": 32,
   "items": [
+    {
+      "title": "사단법인 오늘은, 고립청년 연결을 지원하는 '선라이즈캠프' 참가자 모...",
+      "url": "https://www.lifein.news/news/articleView.html?idxno=17624",
+      "date": "Thu, 01 Aug 2024 10:38:00 +0900",
+      "source": "사단법인 오늘은",
+      "portal": "네이버"
+    },
+    {
+      "title": "사단법인 오늘은, 청년 마음 챙김 위한 문화예술 참여 프로그램 '아트퍼...",
+      "url": "https://www.lifein.news/news/articleView.html?idxno=17618",
+      "date": "Wed, 31 Jul 2024 11:02:00 +0900",
+      "source": "사단법인 오늘은",
+      "portal": "네이버"
+    },
+    {
+      "title": "시흥시 청소년청년재단, 도내 재단 협력 방안",
+      "url": "http://www.breaknews.com/1261973",
+      "date": "Sun, 20 Dec 2026 11:48:00 +0900",
+      "source": "청년재단",
+      "portal": "네이버"
+    },
+    {
+      "title": "시흥시청소년청년재단, 경기도 청소년재단 공동협력 강화",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097025",
+      "date": "Sun, 20 Dec 2026 10:10:00 +0900",
+      "source": "청년재단",
+      "portal": "네이버"
+    },
     {
       "title": "시흥시, 청소년·청년동아리 643개 지원…역대 최대 규모",
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096687",
@@ -29,20 +57,6 @@
       "title": "시흥시 643개 청소년·청년동아리에 6억 3천여만 원 지원",
       "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505892",
       "date": "Fri, 18 Dec 2026 09:10:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "시흥시청소년청년재단, '시흥시 청소년청년동아리지원사업' 643개 동아리...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2032655",
-      "date": "Fri, 18 Dec 2026 09:02:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "'순채 열풍' 본 청년재단 이사장... 소중한 노동 이야기...투정 아닌 열...",
-      "url": "https://www.ytn.co.kr/_ln/0103_202612171912441360",
-      "date": "Thu, 17 Dec 2026 19:12:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
@@ -187,6 +201,13 @@
       "portal": "네이버"
     },
     {
+      "title": "서울 청년 AI 성장권, 21일 오전 10시 우선 접수…1998~2008년생 대상",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=853510",
+      "date": "Sun, 20 Dec 2026 12:00:00 +0900",
+      "source": "서울청년기지개센터",
+      "portal": "네이버"
+    },
+    {
       "title": "[앵커 선도대학을 가다/한성대학교] AI를 지역의 힘으로… 교통약자 이...",
       "url": "https://news.unn.net/news/articleView.html?idxno=602707",
       "date": "Fri, 18 Dec 2026 16:30:00 +0900",
@@ -211,13 +232,6 @@
       "title": "방 안의 청년, 곁에서 버틴 부모…서울시가 함께 회복 돕는다",
       "url": "https://www.kukinews.com/article/view/kuk202612170228?mtm_campaign=naver",
       "date": "Thu, 17 Dec 2026 19:16:00 +0900",
-      "source": "서울청년기지개센터",
-      "portal": "네이버"
-    },
-    {
-      "title": "고립·은둔 청년 회복에 부모 역할 중요…가족 지원 확대",
-      "url": "https://www.newsis.com/view/NISX20261217_0003913961",
-      "date": "Thu, 17 Dec 2026 18:14:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     }
