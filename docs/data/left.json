@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:06:14.295+09:00",
+  "updated_at": "2026-12-25T13:52:59.765+09:00",
   "stats": {
     "사단법인 오늘은": 2,
     "청년재단": 5,
@@ -23,6 +23,13 @@
       "url": "https://www.lifein.news/news/articleView.html?idxno=17618",
       "date": "Wed, 31 Jul 2024 11:02:00 +0900",
       "source": "사단법인 오늘은",
+      "portal": "네이버"
+    },
+    {
+      "title": "청년재단·캠코, 유휴 국유재산 활용 ‘청년 드림공간’ 1·2호점 개소",
+      "url": "https://www.joongang.co.kr/article/25490633",
+      "date": "Thu, 24 Dec 2026 16:55:00 +0900",
+      "source": "청년재단",
       "portal": "네이버"
     },
     {
@@ -50,13 +57,6 @@
       "title": "청년재단, 캠코와 유휴 국유재산 활용한 ‘청년 드림 공간’ 1·2호점 개...",
       "url": "http://www.segyebiz.com/newsView/20261224506393?OutUrl=naver",
       "date": "Thu, 24 Dec 2026 11:06:00 +0900",
-      "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "청년재단, 유휴 국유재산 활용한 ‘청년 드림 공간’ 종로·금산에 개소",
-      "url": "https://www.segye.com/newsView/20261224506194?OutUrl=naver",
-      "date": "Thu, 24 Dec 2026 10:59:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
@@ -117,15 +117,15 @@
       "portal": "네이버"
     },
     {
-      "title": "안무서운회사·청년재단, 19개 기관과 맞손… 고립·은둔 청년 24명 일경...",
-      "url": "https://www.fnnews.com/news/202611021017132902",
+      "title": "안무서운회사, 민간 기관과 고립·은둔 청년 일경험 프로그램 '청년On U...",
+      "url": "https://www.hankyung.com/article/202611029752O",
       "date": "Tue, 03 Nov 2026 10:01:00 +0900",
       "source": "(주)안무서운회사",
       "portal": "네이버"
     },
     {
-      "title": "안무서운회사, 민간 기관과 고립·은둔 청년 일경험 프로그램 '청년On U...",
-      "url": "https://www.hankyung.com/article/202611029752O",
+      "title": "안무서운회사·청년재단, 19개 기관과 맞손… 고립·은둔 청년 24명 일경...",
+      "url": "https://www.fnnews.com/news/202611021017132902",
       "date": "Tue, 03 Nov 2026 10:01:00 +0900",
       "source": "(주)안무서운회사",
       "portal": "네이버"
@@ -201,6 +201,20 @@
       "portal": "네이버"
     },
     {
+      "title": "서울 청년 50만 명에 'AI 무료 이용권' … 내년 1월 4일부터 신청",
+      "url": "https://www.newdaily.co.kr/site/data/html/2026/12/24/2026122450239.html",
+      "date": "Thu, 24 Dec 2026 15:50:00 +0900",
+      "source": "서울청년기지개센터",
+      "portal": "네이버"
+    },
+    {
+      "title": "서울시, 청년 AI성장권 신청 일정 앞당긴다…1월 4일부터 신청 가능",
+      "url": "https://www.mk.co.kr/article/12242278",
+      "date": "Thu, 24 Dec 2026 15:03:00 +0900",
+      "source": "서울청년기지개센터",
+      "portal": "네이버"
+    },
+    {
       "title": "서울 청년 AI 성장권, 21일 오전 10시 우선 접수…1998~2008년생 대상",
       "url": "https://www.jemin.com/news/articleView.html?idxno=853510",
       "date": "Sun, 20 Dec 2026 12:00:00 +0900",
@@ -218,20 +232,6 @@
       "title": "“내 아이가 세상과 단절된 삶을 산다면···부모인 나는 어떻게 해야...",
       "url": "https://www.khan.co.kr/article/202612172033001",
       "date": "Thu, 17 Dec 2026 20:33:00 +0900",
-      "source": "서울청년기지개센터",
-      "portal": "네이버"
-    },
-    {
-      "title": "방 안의 청년, 곁에서 버틴 부모…서울시가 함께 회복 돕는다",
-      "url": "https://www.kukinews.com/article/view/kuk202612170228?mtm_campaign=naver",
-      "date": "Thu, 17 Dec 2026 19:16:00 +0900",
-      "source": "서울청년기지개센터",
-      "portal": "네이버"
-    },
-    {
-      "title": "고립·은둔 청년 회복에 부모 역할 중요…가족 지원 확대",
-      "url": "https://www.newsis.com/view/NISX20261217_0003913961",
-      "date": "Thu, 17 Dec 2026 18:14:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     }
