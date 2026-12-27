@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T13:50:33.925+09:00",
+  "updated_at": "2026-12-27T13:38:11.056+09:00",
   "stats": {
-    "사단법인 오늘은": 3,
+    "사단법인 오늘은": 4,
     "청년재단": 5,
     "고민정거장": 5,
     "(주)안무서운회사": 5,
@@ -9,7 +9,7 @@
     "무브유어마인드": 5,
     "서울청년기지개센터": 5
   },
-  "total": 33,
+  "total": 34,
   "items": [
     {
       "title": "사단법인 오늘은, 고립청년 연결을 지원하는 '선라이즈캠프' 참가자 모...",
@@ -26,6 +26,13 @@
       "portal": "네이버"
     },
     {
+      "title": "문화예술 사단법인 오늘은, '청년zip중' 예술가 22명 지원",
+      "url": "http://www.handmk.com/news/articleView.html?idxno=20093",
+      "date": "Wed, 07 Feb 2024 10:16:00 +0900",
+      "source": "사단법인 오늘은",
+      "portal": "네이버"
+    },
+    {
       "title": "사단법인 오늘은, '청년zip중' 신진예술가 제작지원 공모",
       "url": "http://www.goodmorningcc.com/news/articleView.html?idxno=304355",
       "date": "Wed, 07 Feb 2024 08:14:00 +0900",
@@ -33,37 +40,37 @@
       "portal": "네이버"
     },
     {
-      "title": "청년재단·캠코, 유휴 국유재산 활용 ‘청년 드림공간’ 1·2호점 개소",
-      "url": "https://www.joongang.co.kr/article/25490633",
-      "date": "Thu, 24 Dec 2026 16:55:00 +0900",
+      "title": "'청년 삶 바꾼 논산시'… 논산시청년센터, 취업 지원·복지·마음건강 '...",
+      "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2323248",
+      "date": "Sun, 27 Dec 2026 13:33:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "청년재단, 옛 파출소·사무소 변신시킨 ‘청년 드림 공간’ 1·2호점 운...",
-      "url": "https://www.seoul.co.kr/news/economy/2026/12/24/20261224500106?wlog_tag3=naver",
-      "date": "Thu, 24 Dec 2026 11:39:00 +0900",
+      "title": "논산시청소년청년재단 청소년 210명에게 '천사장학금' 4500만원 전달",
+      "url": "http://www.cctimes.kr/news/articleView.html?idxno=944157",
+      "date": "Sun, 27 Dec 2026 11:48:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "옛 파출소와 사무실이 청년 거점으로… 청년재단, '청년 드림 공간' 1·...",
-      "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256362",
-      "date": "Thu, 24 Dec 2026 11:30:00 +0900",
+      "title": "논산 청년 13명 '일일 산타' 아동·청소년에게 디저트 나눔",
+      "url": "http://www.cctimes.kr/news/articleView.html?idxno=944168",
+      "date": "Sun, 27 Dec 2026 11:48:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "청년재단·캠코, 유휴 국유재산에 청년 창업·일경험 공간 조성",
-      "url": "https://magazine.hankyung.com/job-joy/article/202612240439d",
-      "date": "Thu, 24 Dec 2026 11:26:00 +0900",
+      "title": "논산시청소년청년재단, 210명에 천사 장학금",
+      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201648",
+      "date": "Sun, 27 Dec 2026 10:51:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
     {
-      "title": "청년재단, 캠코와 유휴 국유재산 활용한 ‘청년 드림 공간’ 1·2호점 개...",
-      "url": "http://www.segyebiz.com/newsView/20261224506393?OutUrl=naver",
-      "date": "Thu, 24 Dec 2026 11:06:00 +0900",
+      "title": "'논산 청년산타' 아동·청소년에 추억 선사",
+      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201669",
+      "date": "Sun, 27 Dec 2026 10:50:00 +0900",
       "source": "청년재단",
       "portal": "네이버"
     },
@@ -124,15 +131,15 @@
       "portal": "네이버"
     },
     {
-      "title": "안무서운회사·청년재단, 19개 기관과 맞손… 고립·은둔 청년 24명 일경...",
-      "url": "https://www.fnnews.com/news/202611021017132902",
+      "title": "안무서운회사, 민간 기관과 고립·은둔 청년 일경험 프로그램 '청년On U...",
+      "url": "https://www.hankyung.com/article/202611029752O",
       "date": "Tue, 03 Nov 2026 10:01:00 +0900",
       "source": "(주)안무서운회사",
       "portal": "네이버"
     },
     {
-      "title": "안무서운회사, 민간 기관과 고립·은둔 청년 일경험 프로그램 '청년On U...",
-      "url": "https://www.hankyung.com/article/202611029752O",
+      "title": "안무서운회사·청년재단, 19개 기관과 맞손… 고립·은둔 청년 24명 일경...",
+      "url": "https://www.fnnews.com/news/202611021017132902",
       "date": "Tue, 03 Nov 2026 10:01:00 +0900",
       "source": "(주)안무서운회사",
       "portal": "네이버"
@@ -208,6 +215,13 @@
       "portal": "네이버"
     },
     {
+      "title": "[청년발언대] 방 안에 갇힌 청년들…사회적 고립, '맞춤형 원스톱 예방...",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=231648",
+      "date": "Sat, 26 Dec 2026 14:00:00 +0900",
+      "source": "서울청년기지개센터",
+      "portal": "네이버"
+    },
+    {
       "title": "서울 청년 50만 명에 'AI 무료 이용권' … 내년 1월 4일부터 신청",
       "url": "https://www.newdaily.co.kr/site/data/html/2026/12/24/2026122450239.html",
       "date": "Thu, 24 Dec 2026 15:50:00 +0900",
@@ -232,13 +246,6 @@
       "title": "오세훈 “고립·은둔 청년 회복에 부모 가교 역할이 가장 중요”",
       "url": "https://www.dt.co.kr/article/12101290?ref=naver",
       "date": "Fri, 18 Dec 2026 06:00:00 +0900",
-      "source": "서울청년기지개센터",
-      "portal": "네이버"
-    },
-    {
-      "title": "“내 아이가 세상과 단절된 삶을 산다면···부모인 나는 어떻게 해야...",
-      "url": "https://www.khan.co.kr/article/202612172033001",
-      "date": "Thu, 17 Dec 2026 20:33:00 +0900",
       "source": "서울청년기지개센터",
       "portal": "네이버"
     }
