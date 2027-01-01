@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T14:16:40.489+09:00",
+  "updated_at": "2027-01-01T14:39:58.856+09:00",
   "stats": {
-    "사단법인 오늘은": 0,
+    "사단법인 오늘은": 1,
     "청년재단": 1,
     "고민정거장": 5,
     "(주)안무서운회사": 5,
@@ -9,20 +9,20 @@
     "무브유어마인드": 5,
     "서울청년기지개센터": 5
   },
-  "total": 26,
+  "total": 27,
   "items": [
+    {
+      "title": "[주간 책타래] 형사님은 마약 해봤어요? 外",
+      "url": "https://www.womennews.co.kr/news/articleView.html?idxno=286361",
+      "date": "Fri, 01 Jan 2027 06:00:00 +0900",
+      "source": "사단법인 오늘은",
+      "portal": "네이버"
+    },
     {
       "title": "부동산감독원·청년정책진흥원…李 공언한 신규기관 내년 출범도 불투명",
       "url": "https://www.sedaily.com/article/20132794?ref=naver",
       "date": "Wed, 30 Dec 2026 17:44:00 +0900",
       "source": "청년재단",
-      "portal": "네이버"
-    },
-    {
-      "title": "경기도, 고립·은둔 청년 사회복귀 지원 강화",
-      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=247730",
-      "date": "Fri, 20 Nov 2026 12:30:00 +0900",
-      "source": "고민정거장",
       "portal": "네이버"
     },
     {
@@ -54,6 +54,13 @@
       "portal": "네이버"
     },
     {
+      "title": "청소년 지원 끝난 뒤엔 어디로?…성북구, '경계선 지능 청년' 지원 공백...",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=226023",
+      "date": "Thu, 03 Sep 2026 12:32:00 +0900",
+      "source": "고민정거장",
+      "portal": "네이버"
+    },
+    {
       "title": "청년재단, 캠코와 유휴 국유재산 활용한 ‘청년 드림 공간’ 1·2호점 개...",
       "url": "http://www.segyebiz.com/newsView/20261224506393?OutUrl=naver",
       "date": "Thu, 24 Dec 2026 11:06:00 +0900",
@@ -75,15 +82,15 @@
       "portal": "네이버"
     },
     {
-      "title": "안무서운회사·청년재단, 19개 기관과 맞손… 고립·은둔 청년 24명 일경...",
-      "url": "https://www.fnnews.com/news/202611021017132902",
+      "title": "안무서운회사, 민간 기관과 고립·은둔 청년 일경험 프로그램 '청년On U...",
+      "url": "https://www.hankyung.com/article/202611029752O",
       "date": "Tue, 03 Nov 2026 10:01:00 +0900",
       "source": "(주)안무서운회사",
       "portal": "네이버"
     },
     {
-      "title": "안무서운회사, 민간 기관과 고립·은둔 청년 일경험 프로그램 '청년On U...",
-      "url": "https://www.hankyung.com/article/202611029752O",
+      "title": "안무서운회사·청년재단, 19개 기관과 맞손… 고립·은둔 청년 24명 일경...",
+      "url": "https://www.fnnews.com/news/202611021017132902",
       "date": "Tue, 03 Nov 2026 10:01:00 +0900",
       "source": "(주)안무서운회사",
       "portal": "네이버"
