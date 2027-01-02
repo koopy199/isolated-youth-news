@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T14:39:58.856+09:00",
+  "updated_at": "2027-01-02T14:03:53.962+09:00",
   "stats": {
-    "사단법인 오늘은": 1,
+    "사단법인 오늘은": 3,
     "청년재단": 1,
     "고민정거장": 5,
     "(주)안무서운회사": 5,
@@ -9,12 +9,26 @@
     "무브유어마인드": 5,
     "서울청년기지개센터": 5
   },
-  "total": 27,
+  "total": 29,
   "items": [
     {
       "title": "[주간 책타래] 형사님은 마약 해봤어요? 外",
       "url": "https://www.womennews.co.kr/news/articleView.html?idxno=286361",
       "date": "Fri, 01 Jan 2027 06:00:00 +0900",
+      "source": "사단법인 오늘은",
+      "portal": "네이버"
+    },
+    {
+      "title": "사단법인 오늘은, 고립청년 연결을 지원하는 '선라이즈캠프' 참가자 모...",
+      "url": "https://www.lifein.news/news/articleView.html?idxno=17624",
+      "date": "Thu, 01 Aug 2024 10:38:00 +0900",
+      "source": "사단법인 오늘은",
+      "portal": "네이버"
+    },
+    {
+      "title": "사단법인 오늘은, 청년 마음 챙김 위한 문화예술 참여 프로그램 '아트퍼...",
+      "url": "https://www.lifein.news/news/articleView.html?idxno=17618",
+      "date": "Wed, 31 Jul 2024 11:02:00 +0900",
       "source": "사단법인 오늘은",
       "portal": "네이버"
     },
